@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>澳門 × 橫琴會展與AI每日精選電子報 | 2026年12月27日</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <style>
+    :root {
+      --primary: #0f2942;
+      --primary-light: #1a3f63;
+      --accent-green: #007a5e;
+      --accent-gold: #c6922c;
+      --bg-page: #f3f5f8;
+      --bg-card: #ffffff;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+      --border-color: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.65;
+      padding-bottom: 60px;
+    }
+
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(15, 41, 66, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      color: #fff;
+    }
+
+    .toolbar-title {
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 6px;
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-share {
+      background-color: #25d366;
+      color: #0b2214;
+    }
+
+    .btn-share:hover {
+      background-color: #20bd5a;
+    }
+
+    .btn-image {
+      background-color: var(--accent-gold);
+      color: #fff;
+    }
+
+    .btn-image:hover {
+      background-color: #b08023;
+    }
+
+    .btn-print {
+      background-color: rgba(255, 255, 255, 0.15);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .btn-print:hover {
+      background-color: rgba(255, 255, 255, 0.25);
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 24px auto;
+      background: var(--bg-card);
+      border-radius: 14px;
+      box-shadow: 0 10px 30px rgba(15, 41, 66, 0.08);
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 65%, var(--accent-green) 100%);
+      color: #ffffff;
+      padding: 36px 32px 30px;
+      position: relative;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(198, 146, 44, 0.25);
+      border: 1px solid rgba(198, 146, 44, 0.7);
+      color: #fbd38d;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      letter-spacing: 1px;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+
+    .hero-subtitle {
+      font-size: 15px;
+      color: rgba(255, 255, 255, 0.88);
+      margin-bottom: 22px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.8);
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      padding-top: 14px;
+    }
+
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      background: #f8fafc;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .stat-item {
+      padding: 16px 12px;
+      text-align: center;
+      border-right: 1px solid var(--border-color);
+    }
+
+    .stat-item:last-child {
+      border-right: none;
+    }
+
+    .stat-num {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--primary);
+      display: block;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .filter-bar {
+      padding: 16px 32px;
+      background: #ffffff;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .filter-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-right: 4px;
+    }
+
+    .filter-chip {
+      border: 1px solid var(--border-color);
+      background: #f8fafc;
+      color: var(--text-main);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-chip.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .news-list {
+      padding: 24px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .news-card {
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 22px;
+      background: #fff;
+      transition: box-shadow 0.2s ease;
+      position: relative;
+    }
+
+    .news-card:hover {
+      box-shadow: 0 6px 18px rgba(15, 41, 66, 0.06);
+    }
+
+    .news-card.hidden {
+      display: none;
+    }
+
+    .card-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .rank-badge {
+      background: var(--primary);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 2px 9px;
+      border-radius: 4px;
+    }
+
+    .rank-badge.top {
+      background: var(--accent-gold);
+    }
+
+    .source-tag {
+      background: #eef6f4;
+      color: var(--accent-green);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 4px;
+    }
+
+    .category-tag {
+      background: #f1f5f9;
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+
+    .card-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 10px;
+      line-height: 1.45;
+    }
+
+    .card-summary {
+      font-size: 15px;
+      color: #334155;
+      text-align: justify;
+      margin-bottom: 14px;
+    }
+
+    .sources-toggle {
+      background: none;
+      border: none;
+      color: var(--primary-light);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 0;
+    }
+
+    .sources-box {
+      margin-top: 10px;
+      padding: 12px 14px;
+      background: #f8fafc;
+      border-radius: 8px;
+      border-left: 3px solid var(--accent-green);
+      font-size: 13px;
+    }
+
+    .sources-box.collapsed {
+      display: none;
+    }
+
+    .source-link-item {
+      margin-bottom: 6px;
+      word-break: break-all;
+    }
+
+    .source-link-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .source-link-item a {
+      color: #0369a1;
+      text-decoration: none;
+    }
+
+    .source-link-item a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      background: #f8fafc;
+      border-top: 1px solid var(--border-color);
+      padding: 22px 32px;
+      font-size: 13px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: #0f2942;
+      color: #fff;
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+      opacity: 0;
+      transition: all 0.3s ease;
+      z-index: 999;
+      max-width: 90vw;
+      text-align: center;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.78);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #fff;
+      border-radius: 12px;
+      max-width: 680px;
+      width: 100%;
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .modal-header {
+      padding: 14px 20px;
+      background: var(--primary);
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .modal-close {
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    .modal-body {
+      padding: 16px;
+      overflow-y: auto;
+      text-align: center;
+      background: #f1f5f9;
+    }
+
+    .modal-body img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+    }
+
+    .modal-footer {
+      padding: 12px 20px;
+      background: #fff;
+      border-top: 1px solid var(--border-color);
+      font-size: 13px;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    @media (max-width: 640px) {
+      .hero { padding: 26px 20px; }
+      .hero h1 { font-size: 22px; }
+      .stats-bar { grid-template-columns: repeat(2, 1fr); }
+      .stat-item:nth-child(2) { border-right: none; }
+      .stat-item:nth-child(1), .stat-item:nth-child(2) { border-bottom: 1px solid var(--border-color); }
+      .filter-bar, .news-list, .footer { padding-left: 18px; padding-right: 18px; }
+      .news-card { padding: 16px; }
+    }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .toolbar, .filter-bar, .sources-toggle { display: none !important; }
+      .container { box-shadow: none; border: none; margin: 0; max-width: 100%; }
+      .sources-box { display: block !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar" data-html2canvas-ignore="true">
+    <div class="toolbar-title">📰 澳門 × 橫琴會展與AI每日電子報</div>
+    <div class="toolbar-actions">
+      <button class="btn btn-share" onclick="copyShareText()">📋 複製社群分享摘要</button>
+      <button class="btn btn-image" id="btnGenImg" onclick="generateLongImage()">🖼️ 生成高清長圖 (PNG)</button>
+      <button class="btn btn-print" onclick="triggerPrint()">🖨️ 列印 / 儲存 PDF</button>
+    </div>
+  </div>
+
+  <div class="container" id="newsletter-capture">
+    <header class="hero">
+      <span class="hero-badge">MACAU &amp; HENGQIN MICE × AI DAILY BRIEF</span>
+      <h1>澳門 × 橫琴會展與 AI 每日精選電子報</h1>
+      <p class="hero-subtitle">聚焦2027澳門旅遊AI全鏈路與「會展＋旅遊」展望、澳門科學館動漫遊戲節與傳統遊戲展雙開幕、澳高校六隊戰全國數智安全賽及橫琴馬拉松今日鳴槍動態</p>
+      <div class="hero-meta">
+        <span>📅 期數：2026年12月27日</span>
+        <span>🔍 核實渠道：澳門日報・澳門特區政府入口網站・正報・活動官網</span>
+        <span>📊 收錄重點：6 則精選</span>
+      </div>
+    </header>
+
+    <section class="stats-bar">
+      <div class="stat-item">
+        <span class="stat-num">3,600 萬人次</span>
+        <span class="stat-label">首十月訪澳客流與AI重塑決策鏈</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">4,910 億元</span>
+        <span class="stat-label">珠三角R&amp;D經費強度達4.11%</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">2 萬名跑者</span>
+        <span class="stat-label">2026橫琴馬拉松今日鳴槍開跑</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">6 支高校隊</span>
+        <span class="stat-label">澳生出戰全國網數智安全競賽</span>
+      </div>
+    </section>
+
+    <nav class="filter-bar" data-html2canvas-ignore="true">
+      <span class="filter-label">主題篩選：</span>
+      <button class="filter-chip active" onclick="filterNews('all', this)">全部 (6)</button>
+      <button class="filter-chip" onclick="filterNews('ai_mice', this)">AI賦能與琴澳發展 (2)</button>
+      <button class="filter-chip" onclick="filterNews('mice_event', this)">歲末展覽與盛事活動 (2)</button>
+      <button class="filter-chip" onclick="filterNews('ai_tech', this)">數智安全與灣區科創 (2)</button>
+    </nav>
+
+    <main class="news-list">
+      <!-- News 1 -->
+      <article class="news-card" data-category="ai_mice">
+        <div class="card-header">
+          <span class="rank-badge top">TOP 01</span>
+          <span class="source-tag">澳門日報</span>
+          <span class="category-tag">AI旅遊全鏈路與會展消費閉環</span>
+        </div>
+        <h2 class="card-title">2027年澳門旅遊市場展望：AI大模型重塑旅行決策全鏈路，「會展＋旅遊」構建高附加值閉環</h2>
+        <p class="card-summary">《澳門日報》12月27日經濟版發表《2027年澳門旅遊市場展望》指出，2027年是澳門落實「三五」規劃及邁向2030年非博彩業佔GDP約60%目標的關鍵期。2026年首十個月訪澳旅客達3,600.45萬人次（年升8.6%），國際旅客219.91萬人次。文章強調，供給側正以「會展＋旅遊」與「大健康＋旅遊」構建高附加值消費閉環；需求側則迎來AI大模型深度重塑行前靈感、個性化規劃、即時多語種翻譯與導覽全流程，倒逼澳門會展文旅商戶升級數字內容與智慧服務。</p>
+        <button class="sources-toggle" data-html2canvas-ignore="true" onclick="toggleSources(this)">🔗 查看多源核實鏈接 (2) ▾</button>
+        <div class="sources-box">
+          <div class="source-link-item">• <strong>主原文鏈接（澳門日報，2026-12-27）：</strong><a href="https://www.macaodaily.com/content/202612/27/c636234.html" target="_blank">https://www.macaodaily.com/content/202612/27/c636234.html</a></div>
+          <div class="source-link-item">• <strong>同日經濟版面索引備份（澳門日報，2026-12-27）：</strong><a href="https://www.macaodaily.com/column/202612/27/colB07.html" target="_blank">https://www.macaodaily.com/column/202612/27/colB07.html</a></div>
+        </div>
+      </article>
+
+      <!-- News 2 -->
+      <article class="news-card" data-category="mice_event">
+        <div class="card-header">
+          <span class="rank-badge top">TOP 02</span>
+          <span class="source-tag">澳門日報 / 活動官網</span>
+          <span class="category-tag">動漫電競會展與科技場館</span>
+        </div>
+        <h2 class="card-title">「2026 LVUP.ACG 澳門動漫遊戲節」科學館會議中心揭幕，電競公開賽與原創科技遊戲同場亮相</h2>
+        <p class="card-summary">《澳門日報》12月27日報導，由中國澳門電競聯盟總會主辦，澳門電競專業人才發展協會、澳門動漫創意促進會及澳門青年電子競技協會協辦，獲旅遊局支持的「2026 LVUP.ACG 澳門動漫遊戲節LV.4」，於12月26日至27日在澳門科學館會議中心舉行。活動一連兩日呈獻第7屆KOM7全澳電競公開賽、偶像舞台、粵語動漫音樂會、Cosplay大賽及二次元市集，並吸引科企攜原創寓教於樂遊戲進駐參展，彰顯澳門科技場館承辦多元動漫電競展會的活力。</p>
+        <button class="sources-toggle" data-html2canvas-ignore="true" onclick="toggleSources(this)">🔗 查看多源核實鏈接 (3) ▾</button>
+        <div class="sources-box">
+          <div class="source-link-item">• <strong>主原文鏈接（澳門日報，2026-12-27）：</strong><a href="https://www.macaodaily.com/content/202612/27/c636188.html" target="_blank">https://www.macaodaily.com/content/202612/27/c636188.html</a></div>
+          <div class="source-link-item">• <strong>活動官方詳情備份（LVUP.ACG官網，2026-12-23）：</strong><a href="https://lvup-acg.com/%E3%80%902026-lv4-lvup-acg-%E5%8B%95%E6%BC%AB%E9%81%8A%E6%88%B2%E7%AF%80%E3%80%91-%E6%9C%80%E7%B5%82%E6%B5%B7%E5%A0%B1%E6%AD%A3%E5%BC%8F%E5%85%AC%E9%96%8B%EF%BC%81%E4%BB%8A%E5%80%8B%E5%86%AC%E6%97%A5/" target="_blank">https://lvup-acg.com/【2026-lv4-lvup-acg-動漫遊戲節】-最終海報正式公開！/</a></div>
+          <div class="source-link-item">• <strong>參展科企公告備份（KCHKD新聞，2026-12-22）：</strong><a href="https://www.kchkd.com/news/1152/%E9%87%87%E6%96%AF%E7%A7%91%E6%8A%80%E7%99%BC%E5%B1%95%E5%85%AC%E5%8F%B8%E7%8E%87%E5%8E%9F%E5%89%B5%E3%80%8AWORDWAR-%E8%8B%B1%E8%AA%9E%E6%88%B0%E9%AD%82%E7%B3%BB%E5%88%97%E3%80%8B%E9%A6%96%E7%99%BB%E6%BE%B3%E9%96%80-%E8%81%96%E8%AA%95%E9%80%B2%E9%A7%90%E3%80%8C2026-LV4-LVUPACG-%E5%8B%95%E6%BC%AB%E9%81%8A%E6%88%B2%E7%AF%80%E3%80%8D" target="_blank">https://www.kchkd.com/news/1152/采斯科技發展公司進駐2026-LV4-LVUPACG動漫遊戲節</a></div>
+        </div>
+      </article>
+
+      <!-- News 3 -->
+      <article class="news-card" data-category="ai_tech">
+        <div class="card-header">
+          <span class="rank-badge top">TOP 03</span>
+          <span class="source-tag">澳門日報</span>
+          <span class="category-tag">網數智安全賽與灣區R&amp;D動能</span>
+        </div>
+        <h2 class="card-title">澳門高校六隊出戰全國信息安全暨「長城盃」網數智安全賽，珠三角R&amp;D投入強度達4.11%</h2>
+        <p class="card-summary">《澳門日報》12月27日報導，由中國信息安全測評中心和教育部高等學校網絡空間安全專業教學指導委員會主辦的第二十屆全國大學生信息安全競賽（創新實踐能力賽）暨第四屆「長城盃」網數智安全賽，吸引澳門高校派出6支隊伍同場競技，展現本澳高校培育網絡與數智安全人才的實戰水準。同日廣東省統計局最新數據亦指，珠三角R&amp;D經費支出達4,910.35億元人民幣（投入強度4.11%），企業研發佔比高達88%，持續強化灣區AI與數智創新底蘊。</p>
+        <button class="sources-toggle" data-html2canvas-ignore="true" onclick="toggleSources(this)">🔗 查看多源核實鏈接 (2) ▾</button>
+        <div class="sources-box">
+          <div class="source-link-item">• <strong>主原文鏈接（澳門日報，2026-12-27）：</strong><a href="https://www.macaodaily.com/content/202612/27/c636221.html" target="_blank">https://www.macaodaily.com/content/202612/27/c636221.html</a></div>
+          <div class="source-link-item">• <strong>同日灣區創新動能報導備份（澳門日報，2026-12-27）：</strong><a href="https://www.macaodaily.com/content/202612/27/c636232.html" target="_blank">https://www.macaodaily.com/content/202612/27/c636232.html</a></div>
+        </div>
+      </article>
+
+      <!-- News 4 -->
+      <article class="news-card" data-category="ai_mice">
+        <div class="card-header">
+          <span class="rank-badge">NO. 04</span>
+          <span class="source-tag">澳門日報 / 橫琴馬拉松官網</span>
+          <span class="category-tag">橫琴盛事與「三五」會展規劃</span>
+        </div>
+        <h2 class="card-title">2026橫琴馬拉松今日鳴槍聚2萬跑者，「三五」規劃聚焦橫琴建設與會展商貿四大重點產業</h2>
+        <p class="card-summary">「2026橫琴人壽保險橫琴馬拉松」於今日（12月27日）上午7時30分在橫琴金融島中央公園鳴槍起跑，吸引國內外2萬名跑者參賽，配套官方預約制點對點擺渡專線與分時分段交通引導，點燃琴澳歲末大型體育盛事熱潮。同日《澳門日報》專論指出，澳門「三五」規劃已明確年度與中期指標，將以政府引導基金及重大項目牽引資源投放至會展商貿及文化體育等「四」大重點產業，並深入推進橫琴深合區建設，推動澳琴空間延伸與多元產業實質突破。</p>
+        <button class="sources-toggle" data-html2canvas-ignore="true" onclick="toggleSources(this)">🔗 查看多源核實鏈接 (3) ▾</button>
+        <div class="sources-box">
+          <div class="source-link-item">• <strong>主原文鏈接（澳門日報，2026-12-27）：</strong><a href="https://www.macaodaily.com/content/202612/27/c636218.html" target="_blank">https://www.macaodaily.com/content/202612/27/c636218.html</a></div>
+          <div class="source-link-item">• <strong>橫琴馬拉松官方賽事資訊（橫琴馬拉松官網，2026-12-23）：</strong><a href="https://www.hengqinmarathon.com/news_detail-297.html?al=zh-tw" target="_blank">https://www.hengqinmarathon.com/news_detail-297.html?al=zh-tw</a></div>
+          <div class="source-link-item">• <strong>同日琴澳體育合作專評備份（澳門日報，2026-12-27）：</strong><a href="https://www.macaodaily.com/content/202612/27/c636194.html" target="_blank">https://www.macaodaily.com/content/202612/27/c636194.html</a></div>
+        </div>
+      </article>
+
+      <!-- News 5 -->
+      <article class="news-card" data-category="mice_event">
+        <div class="card-header">
+          <span class="rank-badge">NO. 05</span>
+          <span class="source-tag">澳門日報</span>
+          <span class="category-tag">互動展陳與文化策展傳承</span>
+        </div>
+        <h2 class="card-title">「中國及澳門傳統民間遊戲專題展覽」科學館揭幕，互動體驗與澳門劇場設計展豐富歲末策展</h2>
+        <p class="card-summary">《澳門日報》12月27日報導，由澳門遊戲文化產業協會主辦、文體基金資助、澳門科學館場地支持的「中國及澳門傳統民間遊戲專題展覽」昨日在科學館揭幕，展期至12月29日，於展覽中心十三及十五號展廳向公眾開放。展覽結合互動投壺裝置及雙陸棋、九連環、葉子戲等瀕失民間遊戲藏品，提升觀展互動性；同日《澳門日報》亦聚焦邁入八年傳承的「澳門劇場設計展」，透過原創作品與沉浸式展陳體驗，展現澳門文化展覽策劃的專業深耕。</p>
+        <button class="sources-toggle" data-html2canvas-ignore="true" onclick="toggleSources(this)">🔗 查看多源核實鏈接 (2) ▾</button>
+        <div class="sources-box">
+          <div class="source-link-item">• <strong>主原文鏈接（澳門日報，2026-12-27）：</strong><a href="https://www.macaodaily.com/content/202612/27/c636211.html" target="_blank">https://www.macaodaily.com/content/202612/27/c636211.html</a></div>
+          <div class="source-link-item">• <strong>同日澳門劇場設計展報導備份（澳門日報，2026-12-27）：</strong><a href="https://www.macaodaily.com/content/202612/27/c636288.html" target="_blank">https://www.macaodaily.com/content/202612/27/c636288.html</a></div>
+        </div>
+      </article>
+
+      <!-- News 6 -->
+      <article class="news-card" data-category="ai_tech">
+        <div class="card-header">
+          <span class="rank-badge">NO. 06</span>
+          <span class="source-tag">澳門日報 / 特區政府入口網站 / 正報</span>
+          <span class="category-tag">國際經貿培訓與AI防詐科普</span>
+        </div>
+        <h2 class="card-title">經科局邀世貿專家在澳辦多邊貿易工作坊，澳門電訊科普AI防詐並聚焦全球超級智能趨勢</h2>
+        <p class="card-summary">《澳門日報》12月27日報導，經濟及科技發展局邀請世界貿易組織（WTO）貿易政策審查司專家來澳舉辦「世貿組織透明度要求工作坊」，培訓特區多個政府部門人員，強化澳門對接國際多邊經貿規則與商貿會展治理的能力。在AI社會科普與前沿趨勢方面，《正報》報導澳門工聯組織親子參觀澳門電訊體驗AI技術並學習防範新型AI詐騙；《澳門日報》同日亦關注馬斯克對2027年超級智能的預測與芯片算力博弈，折射業界對AI技術演進與合規安全的高度重視。</p>
+        <button class="sources-toggle" data-html2canvas-ignore="true" onclick="toggleSources(this)">🔗 查看多源核實鏈接 (4) ▾</button>
+        <div class="sources-box">
+          <div class="source-link-item">• <strong>主原文鏈接（澳門日報，2026-12-27）：</strong><a href="https://www.macaodaily.com/content/202612/27/c636219.html" target="_blank">https://www.macaodaily.com/content/202612/27/c636219.html</a></div>
+          <div class="source-link-item">• <strong>官方新聞稿備份（澳門特區政府入口網站，2026-12-15）：</strong><a href="https://www.gov.mo/zh-hans/news/957895/" target="_blank">https://www.gov.mo/zh-hans/news/957895/</a></div>
+          <div class="source-link-item">• <strong>澳門電訊AI科普報導備份（正報，2026-12-26）：</strong><a href="https://www.chengpou.com.mo/dailynews/265996.html" target="_blank">https://www.chengpou.com.mo/dailynews/265996.html</a></div>
+          <div class="source-link-item">• <strong>同日AI趨勢焦點備份（澳門日報，2026-12-27）：</strong><a href="https://www.macaodaily.com/content/202612/27/c636252.html" target="_blank">https://www.macaodaily.com/content/202612/27/c636252.html</a></div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <div>📌 <strong>澳門 × 橫琴會展與 AI 資訊快報</strong>｜所有新聞均經多源在線核實並附備份鏈接</div>
+      <div>整理日期：2026年12月27日</div>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <!-- Image Preview Modal -->
+  <div class="modal-backdrop" id="imgModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <span>🖼️ 電子報高清長圖已生成</span>
+        <button class="modal-close" onclick="closeModal()">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-footer">
+        <span>💡 電腦請右鍵「另存圖片」；手機請長按圖片儲存或直接轉發</span>
+        <a id="downloadAnchor" class="btn btn-image" download="macau-mice-ai-newsletter-20261227.png">⬇️ 下載 PNG</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      setTimeout(() => t.classList.remove('show'), 3400);
+    }
+
+    function toggleSources(btn) {
+      const box = btn.nextElementSibling;
+      box.classList.toggle('collapsed');
+      const count = box.querySelectorAll('.source-link-item').length;
+      btn.textContent = box.classList.contains('collapsed')
+        ? `🔗 查看多源核實鏈接 (${count}) ▸`
+        : `🔗 收起多源核實鏈接 (${count}) ▾`;
+    }
+
+    function filterNews(cat, chip) {
+      document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+      chip.classList.add('active');
+      document.querySelectorAll('.news-card').forEach(card => {
+        if (cat === 'all' || card.dataset.category === cat) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    function copyShareText() {
+      const shareText = `📰【澳門 × 橫琴會展與 AI 每日精選電子報｜2026.12.27】
+
+1️⃣ 2027年澳門旅遊市場展望：AI大模型重塑旅行決策全鏈路，「會展＋旅遊」構建高附加值閉環。
+🔗 https://www.macaodaily.com/content/202612/27/c636234.html
+
+2️⃣ 「2026 LVUP.ACG 澳門動漫遊戲節」科學館會議中心揭幕，電競公開賽與原創科技遊戲同場亮相。
+🔗 https://www.macaodaily.com/content/202612/27/c636188.html
+
+3️⃣ 澳門高校六隊出戰全國信息安全暨「長城盃」網數智安全賽，珠三角R&D投入強度達4.11%。
+🔗 https://www.macaodaily.com/content/202612/27/c636221.html
+
+4️⃣ 2026橫琴馬拉松今日鳴槍聚2萬跑者，「三五」規劃聚焦橫琴建設與會展商貿四大重點產業。
+🔗 https://www.macaodaily.com/content/202612/27/c636218.html
+
+5️⃣ 「中國及澳門傳統民間遊戲專題展覽」科學館揭幕，互動體驗與澳門劇場設計展豐富歲末策展。
+🔗 https://www.macaodaily.com/content/202612/27/c636211.html
+
+6️⃣ 經科局邀世貿專家在澳辦多邊貿易工作坊，澳門電訊科普AI防詐並聚焦全球超級智能趨勢。
+🔗 https://www.macaodaily.com/content/202612/27/c636219.html`;
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(shareText).then(() => {
+          showToast('✅ 已複製社群分享摘要！可直接貼上至 WhatsApp / 微信群發');
+        }).catch(() => fallbackCopy(shareText));
+      } else {
+        fallbackCopy(shareText);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast('✅ 已複製社群分享摘要！可直接貼上至 WhatsApp / 微信群發');
+    }
+
+    async function generateLongImage() {
+      const btn = document.getElementById('btnGenImg');
+      if (typeof html2canvas === 'undefined') {
+        showToast('⚠️ 截圖組件載入中，請稍候再試或使用瀏覽器列印功能');
+        return;
+      }
+      btn.disabled = true;
+      btn.textContent = '⏳ 正在渲染長圖...';
+
+      const boxes = document.querySelectorAll('.sources-box');
+      const prevStates = Array.from(boxes).map(b => b.classList.contains('collapsed'));
+      boxes.forEach(b => b.classList.remove('collapsed'));
+
+      try {
+        const target = document.getElementById('newsletter-capture');
+        const canvas = await html2canvas(target, {
+          scale: 2,
+          useCORS: true,
+          backgroundColor: '#ffffff'
+        });
+        const dataUrl = canvas.toDataURL('image/png');
+
+        const modalBody = document.getElementById('modalBody');
+        modalBody.innerHTML = '';
+        const img = document.createElement('img');
+        img.src = dataUrl;
+        img.alt = '澳門 × 橫琴會展與 AI 每日精選電子報';
+        modalBody.appendChild(img);
+
+        const dl = document.getElementById('downloadAnchor');
+        dl.href = dataUrl;
+
+        document.getElementById('imgModal').classList.add('open');
+        showToast('✅ 高清長圖已生成！');
+      } catch (err) {
+        showToast('⚠️ 長圖生成失敗：' + err.message);
+      } finally {
+        boxes.forEach((b, i) => {
+          if (prevStates[i]) b.classList.add('collapsed');
+        });
+        btn.disabled = false;
+        btn.textContent = '🖼️ 生成高清長圖 (PNG)';
+      }
+    }
+
+    function closeModal() {
+      document.getElementById('imgModal').classList.remove('open');
+    }
+
+    function triggerPrint() {
+      document.querySelectorAll('.sources-box').forEach(b => b.classList.remove('collapsed'));
+      try {
+        window.print();
+        setTimeout(() => {
+          showToast('💡 若預覽視窗攔截列印，請先下載 HTML 檔案後在瀏覽器開啟列印存為 PDF');
+        }, 600);
+      } catch (e) {
+        showToast('⚠️ 當前預覽環境不支援直接列印，請下載 HTML 後在瀏覽器儲存為 PDF');
+      }
+    }
+  </script>
+</body>
+</html>
